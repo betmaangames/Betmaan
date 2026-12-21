@@ -14,6 +14,14 @@ Responsive static frontend using the requested palette:
 - Betmaan Login (`login.html`)
 - Betmaan Signup (`signup.html`)
 - Blog (`blog.html`)
+- Betmaan Games (`betmaan-games.html`)
+- Slot Games (`slot-games.html`)
+- Roulette (`roulette.html`)
+- Teen Patti (`teen-patti.html`)
+- Blackjack (`blackjack.html`)
+- Poker Games (`poker-games.html`)
+- Aviator (`aviator.html`)
+- Mines (`mines.html`)
 
 The supplied reference screenshot was cropped into local image assets under `assets/` and reused in the page design.
 
@@ -39,3 +47,5 @@ Extract the ZIP and open `index.html` in a browser. For a local server, use VS C
 - Replace sample review copy with genuine, permissioned reviews.
 - Confirm gambling-related content, services and links comply with the laws and licensing requirements in every target jurisdiction.
 - The website is informational only; no betting, casino play, deposits, withdrawals or payments are implemented.
+
+The Games hub connects the nine categories and links the existing Live Casino and Sports Betting pages. New guide imagery is illustrative, not screenshots of actual game interfaces.
